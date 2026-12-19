@@ -23,6 +23,8 @@ export type Technology =
   | 'REST APIs'
   | 'Firebase'
   | 'Gatsby'
+  | 'AI'
+  | 'Distributed Systems'
   | 'E2E Testing';
 
 export type Theme =
@@ -219,6 +221,43 @@ export const partTimeRoles: Role[] = [
 
 export const workRoles: Role[] = [
   {
+    designation: 'Product Engineer',
+    company: 'Ashby',
+    url: 'https://ashbyhq.com',
+    description:
+      "Building Ashby's analytics suite, with a focus on the intersection of reporting and AI.",
+    location: { city: 'Belfast', country: 'United Kingdom' },
+    startDate: new Date('2021-05-01'),
+    tech: [
+      'AWS',
+      'CSS',
+      'GraphQL',
+      'Node.js',
+      'React',
+      'TypeScript',
+      'PostgreSQL',
+      'AI',
+      'Distributed Systems',
+    ],
+    themes: [
+      'Design',
+      'Project Management',
+      'Technical Leadership',
+      'Frontend Development',
+      'Backend Development',
+    ],
+    tools: [
+      'Docker',
+      'GitHub',
+      'GitHub Actions',
+      'AWS CDK',
+      'Figma',
+      'FullStory',
+      'ProductBoard',
+      'Notion',
+    ],
+  },
+  {
     designation: 'Lead Software Engineer',
     company: 'CattleEye',
     url: 'https://cattleeye.com',
@@ -226,6 +265,7 @@ export const workRoles: Role[] = [
       'Leading a team with end to end responsibility for new feature development - requirement gathering, design, implementation, delivery, promotion and feedback. Building CattleEye apps and APIs from scratch.',
     location: { city: 'Belfast', country: 'United Kingdom' },
     startDate: new Date('2021-05-01'),
+    endDate: new Date('2024-08-01'),
     tech: [
       'AWS',
       'C#',

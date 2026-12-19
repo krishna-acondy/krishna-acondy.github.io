@@ -4,7 +4,7 @@
   align-items: center;
   justify-content: space-around;
   min-height: calc(100vh - 64px);
-  padding: 2rem 2rem 0 2rem;
+  padding: 1.2rem 1.2rem 0 1.2rem;
 }
 
 .header {
@@ -24,14 +24,14 @@
 }
 
 .header h1 {
-  font-size: 4rem;
-  line-height: 4rem;
+  font-size: 2rem;
+  line-height: 2rem;
 }
 
 .header h4 {
   opacity: 0.7;
-  font-size: 2rem;
-  line-height: 2rem;
+  font-size: 1.2rem;
+  line-height: 1.22rem;
 }
 
 .button {
@@ -49,7 +49,8 @@
 }
 
 .button:hover {
-  background: linear-gradient(
+  background:
+    linear-gradient(
         rgb(var(--background-start-rgb)),
         rgb(var(--background-start-rgb))
       )
@@ -95,8 +96,8 @@
   }
 
   .header h1 {
-    font-size: 3rem;
-    line-height: 3rem;
+    font-size: 2rem;
+    line-height: 2rem;
   }
 
   .header h4 {

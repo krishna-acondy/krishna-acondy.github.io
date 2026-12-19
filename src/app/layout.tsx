@@ -1,10 +1,13 @@
 import './globals.css';
 import type { Metadata } from 'next';
-import { Fira_Code } from 'next/font/google';
+import { Source_Code_Pro } from 'next/font/google';
 import Head from 'next/head';
 import Header from '~/components/Header';
 
-const firaCode = Fira_Code({ subsets: ['latin'], weight: ['400', '700'] });
+const firaCode = Source_Code_Pro({
+  subsets: ['latin'],
+  weight: ['400', '700'],
+});
 
 const title = 'Krishna Acondy | Lead Full-stack Software Engineer';
 const description =

@@ -57,7 +57,7 @@ export default function Home() {
           )}
           <a
             className={styles.button}
-            href='/krishna-cv-aug-2023.pdf'
+            href='/krishna-cv-dec-2026.pdf'
             target='_blank'
             rel='noopener noreferrer'
             style={{ visibility: showButton ? 'visible' : 'hidden' }}

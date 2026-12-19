@@ -42,6 +42,8 @@ const techColorMap: Record<Technology, string> = {
   'MS SQL': '#ba1c1b',
   Firebase: '#ffcb31',
   Gatsby: '#653499',
+  AI: '#324aa8',
+  'Distributed Systems': '#542880',
 };
 
 const changeBrightness = (hexColor: string, magnitude: number) => {
